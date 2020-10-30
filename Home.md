@@ -13,3 +13,8 @@ This is a SharePoint SPFx Webpart demo project associated with a blog series on 
 * Created:     Date and Time 	
 * Created By:  Person or Group 	
 * Modified By: Person or Group 	
+
+If this blog series is any help to you, please let me know by going to my website, http://bdking71.wordpress.com and commenting on one of the posts associated with this project.  
+
+Thanks!
+~bk
